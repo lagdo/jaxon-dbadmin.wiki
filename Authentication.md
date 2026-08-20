@@ -39,14 +39,14 @@ It will then prompt for the account password, and create the account if the prov
 
 ### Default authentication in Slim
 
-The default for the [Jaxon DbAdmin Slim application](https://github.com/lagdo/dbadmin-app-slim) is to store the users and their credentials in the local `var/dbadmin.sqlite` SQLite database.\
-This database is created and migrated when the application is installed with Composer or in Docker.
+The default for the [Jaxon DbAdmin Slim application](https://github.com/lagdo/dbadmin-app-slim) is to list the users and their credentials in the `users` entry in the `config/app.php` config file.\
+The user password is encrypted.
 
-A CLI command is provided to create a user account in that database.
+A CLI command is provided to create a user account in that entry.
 
 ```bash
-php bin/console user:create --name "Admin" --email "admin@company.com"
+php cli/create-user.php --name "Admin" --email "admin@company.com"
 ```
 
 The command will prompt the user to provide the name and email if the `--name` and `--email` options are omitted.\
-It will then prompt for the account password, and create the account if the provided values are all valid.
+It will then prompt for the account password, and display the entry to be added in the `users` array if the provided values are all valid.
