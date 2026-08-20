@@ -39,8 +39,8 @@ It will then prompt for the account password, and create the account if the prov
 
 ### Default authentication in Slim
 
-The default for the [Jaxon DbAdmin Slim application](https://github.com/lagdo/dbadmin-app-slim) is to list the users and their credentials in the `users` entry in the `config/app.php` config file.\
-The user password is encrypted.
+The default for the [Jaxon DbAdmin Slim application](https://github.com/lagdo/dbadmin-app-slim) is to list the users and their credentials in the `users` entry of the array in the `config/app.php` config file.\
+The encrypted password for each user is defined in that entry.
 
 A CLI command is provided to create a user account in that entry.
 
