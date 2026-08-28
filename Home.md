@@ -4,6 +4,7 @@ Jaxon DbAdmin is a [Jaxon package](https://www.jaxon-php.org/docs/v5x/extensions
 So it's also a single page application, and all its operations are performed with Ajax requests.
 
 Separate packages provide ready-to-use applications which run Jaxon DbAdmin respectively with the [Laravel](https://github.com/lagdo/dbadmin-app-laravel), [Symfony](https://github.com/lagdo/dbadmin-app-symfony) and [Slim](https://github.com/lagdo/dbadmin-app-slim) frameworks.
+
 This blog post on the Jaxon website explains how to install Jaxon DbAdmin on [Backpack](https://backpackforlaravel.com), a Laravel-based admin panel: [https://www.jaxon-php.org/blog/2025/07/install-jaxon-dbadmin-on-backpack.html](https://www.jaxon-php.org/blog/2025/07/install-jaxon-dbadmin-on-backpack.html).
 
 The database access code (and thus the provided features) originates from [Adminer](https://github.com/vrana/adminer).
