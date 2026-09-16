@@ -1,4 +1,6 @@
-Jaxon DbAdmin is a complete rewrite of [Adminer](https://github.com/vrana/adminer), the popular database admin dashboard.
+Jaxon DbAdmin is a modern database manager built on a fully refactored codebase inpired by [Adminer](https://adminer.org) and powered by [Jaxon](https://www.jaxon-php.org) . It brings Adminer into the team era with multi-tab database browsing, query history and bookmarks, all wrapped in a clean, modern interface.
+
+Jaxon DbAdmin is designed with security and accountability in mind. Users authenticate with their own credentials, database secrets stay strictly server-side and are never shared, and every operation can be recorded in an audit log. 
 
 Jaxon DbAdmin is a [Jaxon package](https://www.jaxon-php.org/docs/v5x/extensions/packages.html), that is inserted into a page of an existing PHP application.
 So it's also a single page application, and all its operations are performed with Ajax requests.
@@ -7,7 +9,7 @@ Separate packages provide ready-to-use applications which run Jaxon DbAdmin resp
 
 This blog post on the Jaxon website explains how to install Jaxon DbAdmin on [Backpack](https://backpackforlaravel.com), a Laravel-based admin panel: [https://www.jaxon-php.org/blog/2025/07/install-jaxon-dbadmin-on-backpack.html](https://www.jaxon-php.org/blog/2025/07/install-jaxon-dbadmin-on-backpack.html).
 
-The database access code (and thus the provided features) originates from [Adminer](https://github.com/vrana/adminer).
+The database access code (and thus the provided features) originates from .
 The original code was refactored to take advantage of the latest PHP features (namespaces, interfaces, DI, and so on), and separated into multiple Composer packages.
 - [https://github.com/lagdo/dbadmin-driver](https://github.com/lagdo/dbadmin-driver): common classes and interfaces for the database drivers.
 - [https://github.com/lagdo/dbadmin-driver-pgsql](https://github.com/lagdo/dbadmin-driver-pgsql): the database driver for PostgreSQL.
