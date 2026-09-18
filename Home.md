@@ -1,4 +1,4 @@
-Jaxon DbAdmin is a modern database manager built on a fully refactored codebase inpired by [Adminer](https://adminer.org) and powered by [Jaxon](https://www.jaxon-php.org) . It brings Adminer into the team era with multi-tab database browsing, query history and bookmarks, all wrapped in a clean, modern interface.
+Jaxon DbAdmin is a modern database manager built on a fully refactored codebase inpired by [Adminer](https://adminer.org) and powered by [Jaxon](https://www.jaxon-php.org). It brings Adminer into the team era with multi-tab database browsing, query history and bookmarks, all wrapped in a clean, modern interface.
 
 Jaxon DbAdmin is designed with security and accountability in mind. Users authenticate with their own credentials, database secrets stay strictly server-side and are never shared, and every operation can be recorded in an audit log. 
 
